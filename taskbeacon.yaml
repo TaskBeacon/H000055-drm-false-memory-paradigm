@@ -1,0 +1,21 @@
+id: H000055
+slug: drm-false-memory-paradigm
+title: DRM False Memory Paradigm
+acquisition: behavior
+variant: html
+cognitive_domain:
+  - memory
+  - episodic_memory
+  - false_memory
+maturity: draft
+version:
+  release_tag: v0.1.0-dev
+contracts:
+  taps: v0.2.0
+evidence:
+  - references/alignment-matrix.md
+  - references/validation-checklist.md
+maintainer: []
+runtime:
+  profile: web
+short_description: Browser companion for the DRM false-memory paradigm, preserving list study, recognition confidence ratings, critical lure scoring, and list summaries.
